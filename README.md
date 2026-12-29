@@ -3,8 +3,6 @@
 #### Atualmente Estudando para se tornar um Arquiteto de Software e FullStack em Angular e Java
 #### Formado Análise e Desenvolvimento de Sistemas
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-nunes-1587401b9/)<br/>
-
 ### Tecnologias que uso no meu dia a dia.
 
 <div style="display: inline_block"><br/>
